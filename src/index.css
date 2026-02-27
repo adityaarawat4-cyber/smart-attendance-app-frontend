@@ -1,0 +1,18 @@
+
+ @import "tailwindcss";
+
+
+@theme {
+  --color-pink-50: oklch(0.967 0.015 352.11);
+  --color-pink-100: oklch(0.926 0.033 354.22);
+  --color-pink-200: oklch(0.861 0.067 354.5);
+  --color-pink-300: oklch(0.79 0.109 355);
+  --color-pink-400: oklch(0.719 0.16 354.56);
+  --color-pink-500: oklch(0.656 0.212 354.32);
+  --color-pink-600: oklch(0.55 0.188 354.05);
+  --color-pink-700: oklch(0.452 0.153 354.31);
+  --color-pink-800: oklch(0.353 0.12 354.36);
+  --color-pink-900: oklch(0.245 0.083 354.05);
+  --color-pink-950: oklch(0.197 0.066 354.42);
+}
+ 
